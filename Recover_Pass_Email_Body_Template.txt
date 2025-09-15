@@ -1,0 +1,12 @@
+Hii {fname} {lname},
+<br/>
+<br/>
+
+Welcome to User Registration System...<br/>
+Please find your password below..<br/>
+
+Password : {Temp_Pass} <br/>
+<br/>
+
+Thanks and Regards, <br/>
+User Registration System..<br/>

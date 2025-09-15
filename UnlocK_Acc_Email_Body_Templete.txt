@@ -1,0 +1,17 @@
+Hi {fname} {lname},
+
+<br/>
+
+Welcome to User Registration Management  System, your registration is almost completed..
+<br/>
+Please use below details to unlock your account. <br/>
+
+ <br/>
+ 
+ Temporary Password : {Temp_Pass} <br/>
+ <br/>
+ 
+ 
+ 
+ Thanks and Regards ,  <br/>
+ User Management System  <br/>
